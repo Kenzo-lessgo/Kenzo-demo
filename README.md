@@ -1,2 +1,3 @@
 # Kenzo-demo
-This is my first Repoitory
+This is my first Repository
+Author - Kenzo
