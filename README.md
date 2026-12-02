@@ -1,4 +1,4 @@
 # Kenzo-demo
 This is my first Repository.
 <br>
-Author - Kenzo
+Author - Kenzo (Kenzo-Lesgo)
